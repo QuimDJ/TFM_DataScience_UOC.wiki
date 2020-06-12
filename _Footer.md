@@ -1,4 +1,4 @@
-## [Informació del projecte](https://github.com/QuimDJ/TFM_DataScience_UOC)
+## [Prema qui per Informació del projecte](https://github.com/QuimDJ/TFM_DataScience_UOC)
 
 <div style="width: 100%; clear: both;">
 <div style="float: left; width: 50%;">
