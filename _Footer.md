@@ -1,5 +1,3 @@
-## [Prema qui per Informació del projecte](https://github.com/QuimDJ/TFM_DataScience_UOC)
-
 <div style="width: 100%; clear: both;">
 <div style="float: left; width: 50%;">
 <img src="http://www.uoc.edu/portal/_resources/common/imatges/marca_UOC/UOC_Masterbrand.jpg", align="left">
@@ -10,6 +8,7 @@
   <br>(Font de dades: TWITTER)</b>.</p>
 </div>
 </div>
+<center>## [Prema qui per Informació del projecte](https://github.com/QuimDJ/TFM_DataScience_UOC)</center>
 <div style="text-align:right">
     <span style="font-family:calibri;font-size:8;color:white; background-color:Crimson; text-align:right; margin-left: 0.5cm;padding:0.3cm"> Autor: </span>
     <span style="font-family:calibri;font-size:8;color:white; background-color:RoyalBlue; text-align:center;  margin-right: 0.5cm; padding:0.3cm"><b> Joaquim de Dalmases Juanet </b></span>
